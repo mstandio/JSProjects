@@ -1,0 +1,13 @@
+{
+    "name": "js-projects",
+    "private": true,
+    "workspaces": [
+        "260306-blog-viewer"
+    ],
+    "scripts": {
+        "verify": "npm run verify --workspaces --if-present"
+    },
+    "devDependencies": {
+        "@types/node": "^25.3.5"
+    }
+}

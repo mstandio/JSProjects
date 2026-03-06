@@ -1,0 +1,31 @@
+{
+   "posts": [
+      {
+         "title": "Title 1 page 3",
+         "teaser": "Teaser 1 page 3",
+         "date": "2026-02-21",
+         "url": "/260221-page3",
+         "tags": [
+            "page3"
+         ]
+      },
+      {
+         "title": "Title 2 page 3",
+         "teaser": "Teaser 2 page 3",
+         "date": "2026-02-20",
+         "url": "/260220-page3",
+         "tags": [
+            "page3"
+         ]
+      },
+      {
+         "title": "Title 3 page 3",
+         "teaser": "Teaser 3 page 3",
+         "date": "2026-02-19",
+         "url": "/260219-page3",
+         "tags": [
+            "page3"
+         ]
+      }
+   ]
+}
